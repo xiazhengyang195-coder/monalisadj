@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090b10">
+<link rel="icon" href="data:,">
+<title>夜店蒙娜丽莎</title>
+<style>
+:root{color-scheme:dark}
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#090b10}
+body{min-height:100dvh}
+canvas{display:block;width:100%;height:100%;touch-action:none;outline:none}
+#loader{position:fixed;inset:0;z-index:10;display:grid;place-items:center;background:radial-gradient(circle at 50% 44%,#211824 0,#0c1017 48%,#07090d 100%);transition:opacity .65s ease;pointer-events:none}
+#loader.done{opacity:0}
+.loader-core{position:relative;width:92px;height:92px}
+.loader-ring{position:absolute;border-radius:50%;border:1px solid transparent}
+.loader-ring.a{inset:0;border-top-color:#6ee8e9;border-right-color:#6ee8e955;animation:turn 2.4s linear infinite}
+.loader-ring.b{inset:12px;border-bottom-color:#f06ba8;border-left-color:#f06ba855;animation:turn 1.7s linear infinite reverse}
+.loader-ring.c{inset:27px;border:1px solid #c4a66b99;box-shadow:0 0 22px #c4a66b26,inset 0 0 16px #c4a66b20}
+.loader-gem{position:absolute;left:50%;top:50%;width:9px;height:9px;background:#d2b878;transform:translate(-50%,-50%) rotate(45deg);box-shadow:0 0 18px #d2b87888}
+.loader-track{position:absolute;left:50%;top:calc(50% + 72px);width:164px;height:2px;transform:translateX(-50%);background:#ffffff12;overflow:hidden}
+.loader-track i{display:block;width:100%;height:100%;transform:scaleX(.06);transform-origin:left;background:linear-gradient(90deg,#64dfe5,#c4a66b,#ef6ca8);transition:transform .35s ease}
+@keyframes turn{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.loader-ring{animation:none}#loader,.loader-track i{transition:none}}
+</style>
+  <script type="module" crossorigin src="./assets/index-CJyl2xsl.js"></script>
+</head>
+<body>
+<div id="loader" aria-hidden="true"><div class="loader-core"><i class="loader-ring a"></i><i class="loader-ring b"></i><i class="loader-ring c"></i><i class="loader-gem"></i></div><div class="loader-track"><i id="loader-progress"></i></div></div>
+</body>
+</html>
